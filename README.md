@@ -1,10 +1,6 @@
 
 <div align="center">
-  
-  <img src="C:/Users/Pixel/Desktop/PORTI/novos projetos/typing-text" width="100%"/>
-  
   ![github-contribution-grid-snake-dark](https://github.com/user-attachments/assets/a5384c91-8345-4e5c-96aa-a937707600e4)
-
 </div>
 
 
@@ -13,7 +9,7 @@
 ---
 
 <h4 align="center">
-  💻 Developer in training | 🌱 UX/UI and code lover <br>
+  💻 Developer in training | 🌱 UX/UI and code lover | 🎨 Digital Design <br>
   🎯 Passionate about technology and creativity | ✨ Love immersive experiences.
 </h4>
 
@@ -30,7 +26,7 @@
     <td>
       <h3><code>🚀 A   B   O   U   T       M   E</code></h3> <br><br>
 💼 Currently studying and building personal projects;</li> <br><br>
-🧠 Focused on learning <strong>JavaScript</strong>, <strong>React</strong> and <strong>Node.js;</strong></li> <br><br>
+🧠 Focused on learning </strong></li> <br><br>
 📚 Passionate about tech, design, and continuous growth;</li> <br><br>
     <td>
       <img src="https://github.com/user-attachments/assets/a15159d0-0087-462f-a31e-b692a30f35e0" width="80px"/>
@@ -62,11 +58,10 @@
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
-
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
 </div>
 
 ---
