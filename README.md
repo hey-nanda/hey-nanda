@@ -1,7 +1,7 @@
 
 <div align="center">
   
-  ![typewriter (4)](https://github.com/user-attachments/assets/c189dae6-a31d-49b5-94b1-63131e109759)
+  <img src="C:/Users/Pixel/Desktop/PORTI/novos projetos/typing-text" width="100%"/>
   
   ![github-contribution-grid-snake-dark](https://github.com/user-attachments/assets/a5384c91-8345-4e5c-96aa-a937707600e4)
 
